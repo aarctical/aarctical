@@ -1,7 +1,6 @@
-<h1 align="center">Hi 👋, I'm Arctical</h1>
-<h3 align="center">I love lua.</h3>
+<h3 align="center">Hi 👋, I'm Arctical</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aarctical&label=Profile%20views&color=0e75b6&style=flat" alt="aarctical" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=aarctical&label=Profile%20views&color=lightgrey&style=flat" alt="aarctical" /> </p>
 
 - 🔭 I’m currently working on [AM-Framework (Player Interaction System) for FiveM](https://github.com/aarctial/404) [saGOV (Webapp CAD System) for FiveM](https://github.com/aarctical/saGOV)
 
